@@ -1,0 +1,451 @@
+﻿<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DEMO INSTITUT | Institut de beauté premium</title>
+    <meta name="description" content="DEMO INSTITUT, institut de beauté premium : soins visage, manucure, épilation, massage et rituels sur mesure. Prenez rendez-vous en ligne.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="DEMO INSTITUT | Institut de beauté premium">
+    <meta property="og:description" content="Un institut élégant et moderne pour vos rituels beauté. RDV, appel et contact direct.">
+    <meta property="og:image" content="assets/img/hero-main.jpg">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="theme-color" content="#FAF7F3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+    <!-- Configuration rapide:
+      Modifiez l'objet SITE_CONFIG dans assets/js/main.js.
+      Variables: NOM_INSTITUT, TELEPHONE, EMAIL, ADRESSE, VILLE, HORAIRES, LIEN_RDV, INSTAGRAM, WHATSAPP.
+    -->
+
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="Retour en haut">
+          <span class="brand__mark">DI</span>
+          <span class="brand__name" data-config="NOM_INSTITUT">NOM_INSTITUT</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir ou fermer le menu">
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+          <a href="#top">Accueil</a>
+          <a href="#apropos">À propos</a>
+          <a href="#prestations">Prestations</a>
+          <a href="#tarifs">Tarifs</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#equipe">Équipe</a>
+          <a href="#avis">Avis</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn btn--primary site-header__cta" data-config-href="LIEN_RDV" href="#" target="_blank" rel="noopener noreferrer">
+          Prendre RDV
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="container hero__grid anchor-target" id="accueil">
+          <div class="hero__content reveal">
+            <p class="kicker">Institut éditorial premium</p>
+            <h1 class="hero__title">
+              L'art du soin sur mesure à <span data-config="VILLE">VILLE</span>
+            </h1>
+            <p class="hero__text">
+              Dans un lieu calme et lumineux, chaque rituel est pensé pour sublimer votre peau,
+              vos mains et votre bien-être. Hygiène stricte, produits experts et gestuelle précise.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--ghost" data-config-href="TELEPHONE" data-href-prefix="tel:" data-config-text="TELEPHONE" href="#" aria-label="Appeler l'institut">
+                Appeler
+              </a>
+              <a class="btn btn--primary" data-config-href="LIEN_RDV" href="#" target="_blank" rel="noopener noreferrer">
+                Réserver un rendez-vous
+              </a>
+            </div>
+            <ul class="hero__trust" aria-label="Points forts">
+              <li>Protocoles hygiène certifiés</li>
+              <li>Produits dermo-cosmétiques experts</li>
+              <li>Résultats naturels et durables</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal">
+            <figure class="hero-card hero-card--main">
+              <img src="assets/img/hero-main.jpg" alt="Cabine de soin lumineuse avec table de massage" width="1100" height="850" fetchpriority="high">
+            </figure>
+            <figure class="hero-card hero-card--secondary">
+              <img src="assets/img/hero-detail.jpg" alt="Détail de produits de beauté premium" width="700" height="500" loading="lazy">
+            </figure>
+            <div class="hero-badge" aria-label="Taux de satisfaction client">
+              <span>98%</span>
+              <p>clientes satisfaites</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section">
+        <div class="container about__grid anchor-target" id="apropos">
+          <figure class="about__media reveal">
+            <img src="assets/img/about-ritual.jpg" alt="Professionnelle réalisant un soin visage" width="1000" height="1300" loading="lazy">
+          </figure>
+          <div class="about__content reveal">
+            <p class="kicker">À propos</p>
+            <h2>Une expertise beauté rigoureuse et humaine</h2>
+            <p>
+              Chez <strong data-config="NOM_INSTITUT">NOM_INSTITUT</strong>, chaque cliente bénéficie
+              d'un diagnostic rapide, d'un protocole adapté et d'un suivi clair. Notre approche mélange
+              précision technique, gestuelle douce et sélection exigeante des formules.
+            </p>
+            <div class="about__values">
+              <article class="about__value">
+                <h3>Hygiène</h3>
+                <p>Matériel désinfecté, zones stérilisées, protocoles stricts à chaque soin.</p>
+              </article>
+              <article class="about__value">
+                <h3>Expertise</h3>
+                <p>Praticiennes formées aux techniques visage, corps, ongles et regard.</p>
+              </article>
+              <article class="about__value">
+                <h3>Produits</h3>
+                <p>Actifs performants et textures sensorielles respectueuses de votre peau.</p>
+              </article>
+              <article class="about__value">
+                <h3>Conseil</h3>
+                <p>Routine simple et efficace pour prolonger les résultats à la maison.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services section">
+        <div class="container anchor-target" id="prestations" data-services-component>
+          <div class="section__head reveal">
+            <p class="kicker">Prestations</p>
+            <h2>Nos rituels signature</h2>
+            <p>Des soins concis, performants et adaptés à votre rythme. Cliquez sur une catégorie pour visualiser son ambiance dédiée.</p>
+          </div>
+          <figure class="services__hero reveal" data-services-showcase>
+            <img id="services-main-image" src="assets/img/service-visage.jpg" alt="Soin visage expert en institut" width="1600" height="1000" loading="lazy" data-service-main-image data-fallback-src="assets/img/services-feature.jpg">
+            <figcaption data-service-main-caption aria-live="polite">Soin visage expert : nettoyage profond, éclat immédiat et confort durable.</figcaption>
+            <div class="services__hero-nav" role="group" aria-label="Navigation des visuels de prestations">
+              <button class="services__nav-btn" type="button" data-service-prev aria-label="Afficher le service précédent">Précédent</button>
+              <button class="services__nav-btn" type="button" data-service-next aria-label="Afficher le service suivant">Suivant</button>
+            </div>
+          </figure>
+          <div class="services__grid">
+            <article class="service-card reveal is-active" data-service-card data-service-image="assets/img/service-visage.jpg" data-service-alt="Soin visage expert en cabine institut" data-service-caption="Soin visage expert : nettoyage profond, éclat immédiat et confort durable." role="button" tabindex="0" aria-pressed="true" aria-label="Afficher le visuel du service Soin visage expert" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 13c0-3.2 2.8-6 6.2-6h3.6c3.4 0 6.2 2.8 6.2 6v4H4v-4Z"></path>
+                <path d="M9 7V5.8A2.8 2.8 0 0 1 11.8 3h.4A2.8 2.8 0 0 1 15 5.8V7"></path>
+              </svg>
+              <h3>Soin visage expert</h3>
+              <p>Nettoyage profond, exfoliation douce, masque cible et massage drainant.</p>
+              <span>Durée : 60 min</span>
+            </article>
+            <article class="service-card reveal" data-service-card data-service-image="assets/img/service-epilation.jpg" data-service-alt="Épilation précision en institut de beauté" data-service-caption="Épilation précision : geste rapide, peau nette et finition apaisante." role="button" tabindex="0" aria-pressed="false" aria-label="Afficher le visuel du service Épilation précision" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 5h14M7 9h10M9 13h6M11 17h2"></path>
+                <path d="M5 19 19 5"></path>
+              </svg>
+              <h3>Épilation précision</h3>
+              <p>Cire basse température, geste rapide et finition apaisante.</p>
+              <span>Durée : 20 à 45 min</span>
+            </article>
+            <article class="service-card reveal" data-service-card data-service-image="assets/img/service-manucure.jpg" data-service-alt="Manucure élégance avec finition brillante" data-service-caption="Manucure élégance : ongles soignés, forme harmonieuse et finition brillante." role="button" tabindex="0" aria-pressed="false" aria-label="Afficher le visuel du service Manucure élégance" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17h10"></path>
+                <path d="M8 14h8l1 3H7l1-3Z"></path>
+                <path d="M9 14V8a3 3 0 0 1 6 0v6"></path>
+              </svg>
+              <h3>Manucure élégance</h3>
+              <p>Travail net des cuticules, forme harmonieuse et finition brillante.</p>
+              <span>Durée : 45 min</span>
+            </article>
+            <article class="service-card reveal" data-service-card data-service-image="assets/img/service-massage.jpg" data-service-alt="Massage relaxant aux huiles en institut" data-service-caption="Massage relaxant : relâchement musculaire et récupération globale." role="button" tabindex="0" aria-pressed="false" aria-label="Afficher le visuel du service Massage relaxant" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 13c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2"></path>
+                <path d="M4 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2"></path>
+              </svg>
+              <h3>Massage relaxant</h3>
+              <p>Relâchement musculaire, respiration guidée et récupération globale.</p>
+              <span>Durée : 30 ou 60 min</span>
+            </article>
+            <article class="service-card reveal" data-service-card data-service-image="assets/img/service-cils.jpg" data-service-alt="Extensions de cils volume léger" data-service-caption="Extensions de cils : regard intensifié avec un rendu naturel et élégant." role="button" tabindex="0" aria-pressed="false" aria-label="Afficher le visuel du service Extensions de cils" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 17V9a3 3 0 0 1 3-3h2"></path>
+                <path d="M18 17V9a3 3 0 0 0-3-3h-2"></path>
+                <path d="M9 17h6"></path>
+              </svg>
+              <h3>Extensions de cils</h3>
+              <p>Pose cils à cils ou volume léger pour ouvrir le regard.</p>
+              <span>Durée : 90 min</span>
+            </article>
+            <article class="service-card reveal" data-service-card data-service-image="assets/img/service-sourcils.jpg" data-service-alt="Structuration de sourcils et regard" data-service-caption="Sourcils et regard : structuration précise et ligne naturelle adaptée." role="button" tabindex="0" aria-pressed="false" aria-label="Afficher le visuel du service Sourcils et regard" aria-controls="services-main-image">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v16"></path>
+                <path d="M6 8h12M6 16h12"></path>
+                <circle cx="12" cy="12" r="9"></circle>
+              </svg>
+              <h3>Sourcils et regard</h3>
+              <p>Structuration, teinture et ligne naturelle adaptée à votre visage.</p>
+              <span>Durée : 30 min</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing section">
+        <div class="container anchor-target" id="tarifs">
+          <div class="section__head reveal">
+            <p class="kicker">Tarifs</p>
+            <h2>Transparents et lisibles</h2>
+            <p>Des forfaits clairs, sans surprise. Paiement CB et espèces.</p>
+          </div>
+          <div class="pricing__list reveal">
+            <details class="pricing__group" open>
+              <summary>Visage</summary>
+              <div class="pricing__rows">
+                <p><span>Diagnostic peau express</span><strong>25 EUR</strong></p>
+                <p><span>Soin hydratation intense (60 min)</span><strong>79 EUR</strong></p>
+                <p><span>Soin anti-fatigue glow (75 min)</span><strong>99 EUR</strong></p>
+              </div>
+            </details>
+            <details class="pricing__group">
+              <summary>Ongles</summary>
+              <div class="pricing__rows">
+                <p><span>Manucure complète</span><strong>39 EUR</strong></p>
+                <p><span>Pose semi-permanent</span><strong>45 EUR</strong></p>
+                <p><span>Dépose + soin fortifiant</span><strong>29 EUR</strong></p>
+              </div>
+            </details>
+            <details class="pricing__group">
+              <summary>Corps et épilation</summary>
+              <div class="pricing__rows">
+                <p><span>Massage dos (30 min)</span><strong>49 EUR</strong></p>
+                <p><span>Massage signature (60 min)</span><strong>85 EUR</strong></p>
+                <p><span>Épilation jambes complètes</span><strong>32 EUR</strong></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section">
+        <div class="container anchor-target" id="galerie">
+          <div class="section__head reveal">
+            <p class="kicker">Galerie</p>
+            <h2>Ambiance et résultats</h2>
+            <p>Une sélection d'images en cohérence avec l'univers institut premium.</p>
+          </div>
+          <div class="gallery__masonry">
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-1.jpg" data-alt="Cabine de soin minimaliste" data-caption="Cabine de soin">
+                <img src="assets/img/gallery-1.jpg" alt="Cabine de soin minimaliste" width="900" height="1200" loading="lazy">
+              </button>
+            </figure>
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-2.jpg" data-alt="Détail d'une manucure nude" data-caption="Manucure nude">
+                <img src="assets/img/gallery-2.jpg" alt="Détail d'une manucure nude" width="900" height="800" loading="lazy">
+              </button>
+            </figure>
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-3.jpg" data-alt="Soin visage en cours" data-caption="Soin visage expert">
+                <img src="assets/img/gallery-3.jpg" alt="Soin visage en cours" width="900" height="1200" loading="lazy">
+              </button>
+            </figure>
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-4.jpg" data-alt="Coin accueil avec produits beauté" data-caption="Espace accueil">
+                <img src="assets/img/gallery-4.jpg" alt="Coin accueil avec produits beauté" width="900" height="750" loading="lazy">
+              </button>
+            </figure>
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-5.jpg" data-alt="Pose d'extensions de cils" data-caption="Extensions de cils">
+                <img src="assets/img/gallery-5.jpg" alt="Pose d'extensions de cils" width="900" height="1180" loading="lazy">
+              </button>
+            </figure>
+            <figure class="gallery__item reveal">
+              <button class="gallery__trigger" type="button" data-full="assets/img/gallery-6.jpg" data-alt="Massage relaxant aux huiles" data-caption="Massage signature">
+                <img src="assets/img/gallery-6.jpg" alt="Massage relaxant aux huiles" width="900" height="900" loading="lazy">
+              </button>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="team section">
+        <div class="container anchor-target" id="equipe">
+          <div class="section__head reveal">
+            <p class="kicker">Équipe</p>
+            <h2>Expertes du soin et du détail</h2>
+            <p>Portraits de vos expertes : une équipe qualifiée, attentive et formée aux protocoles d'hygiène et de soin les plus exigeants.</p>
+          </div>
+          <div class="team__grid">
+            <article class="team-card reveal">
+              <img src="assets/img/team-1.jpg" alt="Portrait de Léa, facialiste" width="680" height="880" loading="lazy">
+              <div class="team-card__body">
+                <h3>Léa Martin</h3>
+                <p>Facialiste - Soins peau sensible, glow naturel.</p>
+              </div>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/img/team-2.jpg" alt="Portrait de Sofia, spécialiste onglerie" width="680" height="880" loading="lazy">
+              <div class="team-card__body">
+                <h3>Sofia Dumas</h3>
+                <p>Prothésiste ongulaire - Finitions nettes et durables.</p>
+              </div>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/img/team-3.jpg" alt="Portrait de Camille, spécialiste regard" width="680" height="880" loading="lazy">
+              <div class="team-card__body">
+                <h3>Camille Roy</h3>
+                <p>Lash artist - Extensions cils à cils, ligne de sourcils précise.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews section">
+        <div class="container anchor-target" id="avis">
+          <div class="section__head reveal">
+            <p class="kicker">Avis clientes</p>
+            <h2>Retours récents</h2>
+            <p>Carousel clavier accessible (flèches gauche/droite).</p>
+          </div>
+
+          <div class="carousel reveal" data-carousel>
+            <div class="carousel__controls">
+              <button class="carousel__btn" type="button" data-carousel-prev aria-label="Avis précédent">Précédent</button>
+              <button class="carousel__btn" type="button" data-carousel-next aria-label="Avis suivant">Suivant</button>
+            </div>
+            <div class="carousel__viewport" tabindex="0" aria-live="polite">
+              <article class="carousel__slide is-active">
+                <p class="carousel__quote">"Cabine impeccable, accueil pro et soin visage très efficace. Ma peau était plus lumineuse dès la première séance."</p>
+                <p class="carousel__author">Nadia B. - 5/5</p>
+              </article>
+              <article class="carousel__slide">
+                <p class="carousel__quote">"Manucure parfaite, tenue longue et rendu très élégant. Je réserve déjà mon prochain rendez-vous."</p>
+                <p class="carousel__author">Eva L. - 5/5</p>
+              </article>
+              <article class="carousel__slide">
+                <p class="carousel__quote">"Massage signature top niveau : détente immédiate et vraie sensation de récupération."</p>
+                <p class="carousel__author">Sarah M. - 5/5</p>
+              </article>
+            </div>
+            <div class="carousel__dots" role="tablist" aria-label="Sélection des avis">
+              <button class="carousel__dot is-active" type="button" data-carousel-dot="0" aria-label="Afficher avis 1" aria-pressed="true"></button>
+              <button class="carousel__dot" type="button" data-carousel-dot="1" aria-label="Afficher avis 2" aria-pressed="false"></button>
+              <button class="carousel__dot" type="button" data-carousel-dot="2" aria-label="Afficher avis 3" aria-pressed="false"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section">
+        <div class="container contact__grid anchor-target" id="contact">
+          <div class="contact__panel reveal">
+            <p class="kicker">Contact</p>
+            <h2>Parlons de votre prochain soin</h2>
+            <div class="contact__items">
+              <p><strong>Adresse</strong><span data-config="ADRESSE">ADRESSE</span>, <span data-config="VILLE">VILLE</span></p>
+              <p><strong>Téléphone</strong><a data-config-href="TELEPHONE" data-href-prefix="tel:" data-config-text="TELEPHONE" href="#">TELEPHONE</a></p>
+              <p><strong>Email</strong><a data-config-href="EMAIL" data-href-prefix="mailto:" data-config-text="EMAIL" href="#">EMAIL</a></p>
+              <p><strong>Horaires</strong><span data-config="HORAIRES">HORAIRES</span></p>
+            </div>
+            <div class="contact__social">
+              <a class="btn btn--ghost" data-config-href="WHATSAPP" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn btn--ghost" data-config-href="INSTAGRAM" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap reveal">
+            <form class="contact-form" novalidate>
+              <h3>Envoyer un message</h3>
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+
+              <label for="service">Prestation</label>
+              <select id="service" name="service" required>
+                <option value="">Sélectionnez</option>
+                <option>Soin visage</option>
+                <option>Épilation</option>
+                <option>Manucure</option>
+                <option>Massage</option>
+                <option>Extensions de cils</option>
+              </select>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Vos besoins, vos disponibilités..."></textarea>
+
+              <button class="btn btn--primary" type="submit">Envoyer</button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="container reveal">
+          <div class="contact__map">
+            <iframe title="Carte de localisation" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-map src=""></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__grid">
+        <div>
+          <p class="site-footer__brand" data-config="NOM_INSTITUT">NOM_INSTITUT</p>
+          <p>Institut de beauté premium - soin, regard, ongles et bien-être.</p>
+        </div>
+        <div>
+          <p class="site-footer__title">Liens</p>
+          <a href="#prestations">Prestations</a>
+          <a href="#tarifs">Tarifs</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <p class="site-footer__title">Réseaux</p>
+          <a data-config-href="INSTAGRAM" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a data-config-href="WHATSAPP" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a data-config-href="LIEN_RDV" href="#" target="_blank" rel="noopener noreferrer">Prendre RDV</a>
+        </div>
+        <div>
+          <p class="site-footer__title">Infos légales</p>
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">CGV</a>
+        </div>
+      </div>
+      <div class="container site-footer__bottom">
+        <p>&copy; <span data-year></span> <span data-config="NOM_INSTITUT">NOM_INSTITUT</span>. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Aperçu image">
+      <button class="lightbox__close" type="button" aria-label="Fermer la lightbox">&times;</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Image précédente">Précédente</button>
+      <img class="lightbox__image" src="" alt="">
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Image suivante">Suivante</button>
+      <p class="lightbox__caption"></p>
+    </div>
+
+    <script id="json-ld" type="application/ld+json"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

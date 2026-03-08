@@ -1,0 +1,18 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1300' role='img' aria-labelledby='t d'>
+  <title id='t'>Placeholder about-ritual.jpg</title>
+  <desc id='d'>Image de demonstration a remplacer par votre photo.</desc>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#f7eee9'/>
+      <stop offset='100%' stop-color='#cdb4a6'/>
+    </linearGradient>
+  </defs>
+  <rect width='100%' height='100%' fill='url(#g)'/>
+  <g opacity='0.35' stroke='rgba(255,255,255,0.8)' fill='none'>
+    <circle cx='220' cy='325' r='140'/>
+    <circle cx='740' cy='494' r='80'/>
+    <path d='M0 1014 C 200 910, 500 1196, 1000 1066'/>
+  </g>
+  <rect x='80' y='1092' width='840' height='58' rx='14' fill='rgba(255,255,255,0.72)'/>
+  <text x='50%' y='1129' fill='#3d2f2a' text-anchor='middle' font-size='22' font-family='Arial, sans-serif' letter-spacing='1'>about-ritual.jpg</text>
+</svg>

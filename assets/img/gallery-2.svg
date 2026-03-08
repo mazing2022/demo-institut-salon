@@ -1,0 +1,18 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 800' role='img' aria-labelledby='t d'>
+  <title id='t'>Placeholder gallery-2.jpg</title>
+  <desc id='d'>Image de demonstration a remplacer par votre photo.</desc>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#f2e9e3'/>
+      <stop offset='100%' stop-color='#bfa896'/>
+    </linearGradient>
+  </defs>
+  <rect width='100%' height='100%' fill='url(#g)'/>
+  <g opacity='0.35' stroke='rgba(255,255,255,0.8)' fill='none'>
+    <circle cx='198' cy='200' r='126'/>
+    <circle cx='666' cy='304' r='72'/>
+    <path d='M0 624 C 180 560, 450 736, 900 656'/>
+  </g>
+  <rect x='72' y='672' width='756' height='58' rx='14' fill='rgba(255,255,255,0.72)'/>
+  <text x='50%' y='709' fill='#3d2f2a' text-anchor='middle' font-size='22' font-family='Arial, sans-serif' letter-spacing='1'>gallery-2.jpg</text>
+</svg>

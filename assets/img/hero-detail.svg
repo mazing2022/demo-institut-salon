@@ -1,0 +1,18 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 650' role='img' aria-labelledby='t d'>
+  <title id='t'>Placeholder hero-detail.jpg</title>
+  <desc id='d'>Image de demonstration a remplacer par votre photo.</desc>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#efe8de'/>
+      <stop offset='100%' stop-color='#cba590'/>
+    </linearGradient>
+  </defs>
+  <rect width='100%' height='100%' fill='url(#g)'/>
+  <g opacity='0.35' stroke='rgba(255,255,255,0.8)' fill='none'>
+    <circle cx='198' cy='162' r='126'/>
+    <circle cx='666' cy='247' r='72'/>
+    <path d='M0 507 C 180 455, 450 598, 900 533'/>
+  </g>
+  <rect x='72' y='546' width='756' height='58' rx='14' fill='rgba(255,255,255,0.72)'/>
+  <text x='50%' y='583' fill='#3d2f2a' text-anchor='middle' font-size='22' font-family='Arial, sans-serif' letter-spacing='1'>hero-detail.jpg</text>
+</svg>

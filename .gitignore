@@ -1,0 +1,31 @@
+﻿# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Build / artifacts
+build/
+dist/
+coverage/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Temp / backups
+*.tmp
+*.bak
+*~
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies (if tooling added later)
+node_modules/
